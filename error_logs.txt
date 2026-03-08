@@ -1,0 +1,109 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\bot\BOT\AUTH\Stripe Auth\single.py", line 63, in pp_auth_cmd
+    session = httpx.AsyncClient(
+              ^^^^^^^^^^^^^^^^^^
+TypeError: AsyncClient.__init__() got an unexpected keyword argument 'proxies'
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\bot\BOT\Charge\SHOPIFY GATE\Auto_Shopify [ SG ]\single.py", line 63, in stripe_auth_cmd
+    session = httpx.AsyncClient(
+              ^^^^^^^^^^^^^^^^^^
+TypeError: AsyncClient.__init__() got an unexpected keyword argument 'proxies'
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\bot\BOT\Charge\SHOPIFY GATE\Shopify [ SHO ]\single.py", line 63, in sho_auth_cmd
+    session = httpx.AsyncClient(
+              ^^^^^^^^^^^^^^^^^^
+TypeError: AsyncClient.__init__() got an unexpected keyword argument 'proxies'
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\bot\BOT\Charge\SHOPIFY GATE\Shopify [ SHO ]\single.py", line 63, in sho_auth_cmd
+    session = httpx.AsyncClient(
+              ^^^^^^^^^^^^^^^^^^
+TypeError: AsyncClient.__init__() got an unexpected keyword argument 'proxies'
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Documents\New folder\bot\BOT\helper\buy.py", line 137, in close_message
+    await callback_query.message.delete()
+  File "C:\Python314\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 3213, in delete
+    return await self._client.delete_messages(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\methods\messages\delete_messages.py", line 77, in delete_messages
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.forbidden_403.MessageDeleteForbidden: Telegram says: [403 MESSAGE_DELETE_FORBIDDEN] - You don't have rights to delete messages in this chat, most likely because you are not the author of them (caused by "messages.DeleteMessages")
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Documents\New folder\bot\BOT\helper\buy.py", line 86, in show_payment_methods
+    await callback_query.message.edit_text(payment_info, reply_markup=keyboard)
+  File "C:\Python314\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 2803, in edit_text
+    return await self._client.edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\methods\messages\edit_message_text.py", line 82, in edit_message_text
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 79, in invoke
+    r = await self.session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Python314\Lib\site-packages\pyrogram\session\session.py", line 389, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\site-packages\pyrogram\session\session.py", line 357, in send
+    RPCError.raise_it(result, type(data))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+    ...<5 lines>...
+      is_signed=is_signed)
+pyrogram.errors.exceptions.bad_request_400.MessageNotModified: Telegram says: [400 MESSAGE_NOT_MODIFIED] - The message was not modified because you tried to edit it using the same content (caused by "messages.EditMessage")
+
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Documents\New folder\bot\BOT\Charge\sitebase_chk\single.py", line 88, in stripe_auth_cmd
+    proxies = await get_proxy_format()
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\Documents\New folder\bot\BOT\Charge\sitebase_chk\single.py", line 13, in get_proxy_format
+    return await asyncio.to_thread(_get_proxy_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\Users\ADMIN\Documents\New folder\bot\BOT\Charge\sitebase_chk\single.py", line 19, in _get_proxy_format
+    proxy_port = getproxy.split(":")[1]
+                 ~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
